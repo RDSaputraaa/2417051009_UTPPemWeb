@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang | Rizky</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 flex flex-col min-h-screen">
+    <nav class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-100 p-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">RizKings</a>
+            <button id="menu-btn" class="md:hidden p-2 rounded-lg hover:bg-slate-100 transition focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+            <ul id="mobile-menu" class="hidden md:flex space-x-8 absolute md:relative top-full md:top-auto left-0 w-full md:w-auto bg-white md:bg-transparent p-6 md:p-0 shadow-xl md:shadow-none border-t md:border-none transition-all">
+                <li><a href="index.html" class="block py-2 hover:text-blue-600 transition font-medium">Home</a></li>
+                <li><a href="about.html" class="block py-2 text-blue-600 font-bold">About</a></li>
+                <li><a href="social.html" class="block py-2 hover:text-blue-600 transition font-medium">Social</a></li>
+                <li><a href="skills.html" class="block py-2 hover:text-blue-600 transition font-medium">Skills</a></li>
+                <li><a href="contact.html" class="block py-2 hover:text-blue-600 transition font-medium">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-4xl mx-auto px-6 py-16 w-full mb-10">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-extrabold text-slate-800 mb-4">Tentang Saya</h2>
+            <div class="h-1 w-20 bg-blue-600 mx-auto rounded-full"></div>
+        </div>
+        <div class="bg-white p-8 md:p-12 rounded-3xl border border-slate-100 shadow-sm leading-relaxed text-slate-600 text-lg">
+            <p class="mb-6">Halo! Saya Rizky Dwi Saputra, berdomisili di Bandar Lampung. Saat ini saya adalah mahasiswa aktif di Universitas Lampung yang sangat antusias dengan dunia teknologi informasi.</p>
+            <p class="mb-6">Minat utama saya berada di persimpangan antara logika dan estetika. Saya sangat menyukai mata kuliah Pemrosesan Data Terdistribusi (PDT) dan perancangan algoritma. Di sisi lain, saya juga gemar merancang antarmuka (UI/UX) yang modern dan fungsional menggunakan Figma, memastikan pengalaman pengguna selalu menjadi prioritas.</p>
+            <p>Di luar jam kuliah dan eksplorasi *coding*, saya menikmati eksplorasi kuliner dan makan sebagai hobi utama saya untuk melepas penat dan mencari inspirasi baru.</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
